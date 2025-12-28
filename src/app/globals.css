@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-bg-base: #0a0e13;
+    --color-bg-panel: #0f1318;
+    --color-bg-card: #141821;
+    --color-bg-card-hover: #1a1f2a;
+    --color-bg-modal: #0f1318;
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #9ca3af;
+    --color-text-tertiary: #6b7280;
+    --color-accent-blue: #647dfa;
+    --color-accent-blue-hover: #7b8fff;
+    --color-accent-green: #22c55e;
+    --color-accent-red: #ef4444;
+    --color-accent-yellow: #f59e0b;
+    --color-accent-purple: #a855f7;
+    --color-accent-cyan: #06b6d4;
+    --color-border: #1f2937;
+    --color-border-hover: #374151;
+    --color-border-active: #647dfa;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+  
+  body {
+    background-color: var(--color-bg-base);
+    color: var(--color-text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 3px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-hover);
+  }
+  
+  .bg-panel { background-color: var(--color-bg-panel); }
+  .bg-card { background-color: var(--color-bg-card); }
+  .bg-card-hover { background-color: var(--color-bg-card-hover); }
+  .text-primary { color: var(--color-text-primary); }
+  .text-secondary { color: var(--color-text-secondary); }
+  .text-tertiary { color: var(--color-text-tertiary); }
+  .border-default { border-color: var(--color-border); }
+}
